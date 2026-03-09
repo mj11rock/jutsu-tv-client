@@ -1,0 +1,67 @@
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #14141f;
+  --bg-card: #1a1a2e;
+  --bg-card-hover: #252545;
+  --text-primary: #eaeaff;
+  --text-secondary: #8888aa;
+  --accent: #6c5ce7;
+  --accent-light: #a29bfe;
+  --danger: #ff6b6b;
+  --success: #51cf66;
+  --focus-ring: #6c5ce7;
+  --safe-margin: 54px;
+  --card-radius: 12px;
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'SamsungOne', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Focus styles for spatial navigation */
+.focusable {
+  outline: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.focusable.focused {
+  transform: scale(1.05);
+  box-shadow: 0 0 0 4px var(--focus-ring), 0 8px 32px rgba(108, 92, 231, 0.3);
+  z-index: 10;
+}
+
+.app-layout {
+  display: flex;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}

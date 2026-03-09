@@ -1,0 +1,16 @@
+.home-page {
+  flex: 1;
+  padding: var(--safe-margin);
+  padding-left: 32px;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 32px;
+  color: var(--text-secondary);
+}
